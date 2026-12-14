@@ -19,3 +19,9 @@ This code uses ``pre-commit`` to maintain ``black`` formatting and ``flake8`` co
 To enable this, run the following command once::
 
     pre-commit install
+
+Version History
+===============
+
+The version history is maintained with the ``towncrier`` system.
+See `here <doc/news/README.rst>`_ for the details.
